@@ -5,5 +5,9 @@
 | ZEN Blue      | Yes                           | Yes, Python Scripting | No          | Yes, limited time | Yes        |
 | ZEN Core      | Yes, GxP module               | Yes, Python Scripting | No          | Yes, limited time | Yes        |
 | APEER *       | N.A.                          | Yes, any language     | Yes         | Yes               | Yes        |
-|---------------+-------------------------------+-----------------------+-------------+-------------------+------------|
+| Python        | N.A.                          | Yes                   | Yes         | N.A.              | No         |
+| MATLAB        | N.A.                          | Yes                   | No          | Yes, limited time | Yes        |
+| ImageJ        | Yes                           | Yes                   | Yes         | N.A.              | No         |
+| iLastik       | Yes, by model                 | Yes, using model      | Yes         | N.A.              | No         |
+
 
